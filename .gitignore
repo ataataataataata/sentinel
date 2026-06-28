@@ -1,0 +1,14 @@
+# IDE ve Build dosyaları
+.cmake/
+build/
+cmake-build-*/
+*.exe
+*.o
+*.obj
+*.a
+*.lib
+*.pdb
+
+# Gizli dosyalar
+.idea/
+.DS_Store
